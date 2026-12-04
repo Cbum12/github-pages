@@ -1,0 +1,16 @@
+{
+  "brand": "MarginPilot",
+  "hero_title": "Stop guessing what to charge.",
+  "hero_description": "Calculate a profitable quote in seconds, understand your break-even point, and build a business that pays you what your work is worth.",
+  "product_name": "Service Profit Toolkit",
+  "product_price": 29,
+  "checkout_url": "",
+  "support_email": "",
+  "last_ai_copy_update": "",
+  "owner_controls": {
+    "monthly_software_budget_usd": 0,
+    "allow_auto_spending": false,
+    "allow_price_changes": false,
+    "allow_outbound_marketing": false
+  }
+}

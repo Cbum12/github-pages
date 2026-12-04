@@ -1,0 +1,40 @@
+name: MarginPilot AI manager
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '22 14 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: marginpilot-editor
+  cancel-in-progress: false
+jobs:
+  maintain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test calculators and safety gates
+        run: python -m unittest discover -s marginpilot/tests -v
+      - name: Weekly bounded editorial AI
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          BUSINESS_METRICS_JSON: ${{ secrets.BUSINESS_METRICS_JSON }}
+          GROQ_MODEL: llama-3.1-8b-instant
+        run: python marginpilot/agent/manager.py
+      - name: Recheck data after AI
+        run: python -m unittest discover -s marginpilot/tests -v
+      - name: Commit editorial JSON only
+        run: |
+          if ! git diff --quiet -- marginpilot/data/site.json marginpilot/data/articles.json; then
+            git config user.name "marginpilot-ai[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- marginpilot/data/site.json marginpilot/data/articles.json
+            git commit -m "MarginPilot: constrained weekly AI editorial update [skip ci]"
+            git push
+          else
+            echo "No changes to publish."
+          fi

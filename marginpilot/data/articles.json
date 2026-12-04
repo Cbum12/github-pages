@@ -1,0 +1,59 @@
+[
+  {
+    "slug": "margin-vs-markup",
+    "title": "Margin vs. markup: why the difference matters",
+    "description": "Learn why adding 40% to costs does not create a 40% margin.",
+    "sections": [
+      {
+        "heading": "The two percentages use different denominators",
+        "body": "Gross margin compares gross profit with selling price. Markup compares gross profit with cost. Both use the same dollar profit but answer different questions. The distinction matters when you set target prices."
+      },
+      {
+        "heading": "A simple $60 example",
+        "body": "If a job costs $60 and you charge $100, the job produces $40 in gross profit. That is a 40% gross margin ($40 divided by $100) and about 66.7% markup ($40 divided by $60). Adding a 40% markup to $60 would instead yield an $84 price and roughly 28.6% gross margin."
+      },
+      {
+        "heading": "Use a target margin to find price",
+        "body": "Estimate every direct cost and relevant overhead allocation. Then divide the total estimated cost by (1 minus your margin expressed as a decimal). A $60 job cost at 40% target margin requires $60 divided by 0.60, or $100. Check actual costs after the job and revise your assumptions."
+      }
+    ]
+  },
+  {
+    "slug": "service-job-costs",
+    "title": "Six costs easy to miss when quoting a service job",
+    "description": "A profitable quote starts with a realistic estimate, not just supplies.",
+    "sections": [
+      {
+        "heading": "Time away from the job site",
+        "body": "Travel, scheduling, loading equipment, communication, invoicing, and collecting payments take time. Decide how to allocate these costs across jobs instead of treating all non-billable time as free."
+      },
+      {
+        "heading": "Wear, overhead, and rework",
+        "body": "Consider vehicle wear, equipment replacement, insurance, software, payment fees, advertising, and a reasonable allowance for returning to fix mistakes. Do not double count the same expense as both labor and overhead."
+      },
+      {
+        "heading": "Owner pay is not automatically business profit",
+        "body": "Paying yourself for the work you perform is a labor expense for planning purposes. A business can cover that pay yet still need a return for the risks and capital invested. Compare estimated profit with actual monthly cash flow and update your quoting model."
+      }
+    ]
+  },
+  {
+    "slug": "break-even-service-business",
+    "title": "How to calculate break-even jobs each month",
+    "description": "Turn your fixed costs and contribution per job into a practical monthly target.",
+    "sections": [
+      {
+        "heading": "Start with fixed monthly costs",
+        "body": "List business costs that do not change much with the number of jobs in the relevant range: insurance, rent, baseline software, and equipment financing. Use an average month for bills paid annually."
+      },
+      {
+        "heading": "Find contribution per job",
+        "body": "Subtract variable cost per job from the selling price per job. Variable costs can include supplies, contract labor, travel that scales with jobs, and per-transaction fees. That difference is the money available to cover fixed costs and then profit."
+      },
+      {
+        "heading": "Convert the result to whole jobs",
+        "body": "If your monthly fixed costs are $1,600 and each $250 job has $90 of variable cost, contribution is $160. You need at least 10 jobs to cover $1,600 of fixed costs. Beyond that, each similar job can contribute $160 before taxes and other unmodeled costs. If contribution is zero or negative, increasing volume alone does not solve the problem."
+      }
+    ]
+  }
+]
